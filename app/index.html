@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Japan in Numbers — National Statistics Explorer</title>
+<meta name="description" content="Explore Japan's official statistics: population, ageing, economy, work, prefectures, land and climate — with charts, a prefecture map and a full data table.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="#/">
+    <span class="brand-mark" aria-hidden="true">JP</span>
+    <span class="brand-text">Japan in Numbers<small>National Statistics Explorer</small></span>
+  </a>
+  <nav class="site-nav" aria-label="Sections">
+    <a href="#/" data-nav="home">Overview</a>
+    <a href="#/population" data-nav="population">Population</a>
+    <a href="#/economy" data-nav="economy">Economy &amp; Work</a>
+    <a href="#/prefectures" data-nav="prefectures">Prefectures</a>
+    <a href="#/land" data-nav="land">Land &amp; Life</a>
+  </nav>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="site-foot">
+  <div class="foot-inner">
+    <p class="foot-title">Sources</p>
+    <ul id="source-list"></ul>
+    <p class="foot-note">Figures are published official statistics, shown with their reference year on each panel.
+    This is an independent explorer, not a government website. Population by prefecture: 2020 Census;
+    national totals: October 2024 estimates unless a panel says otherwise.</p>
+  </div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
